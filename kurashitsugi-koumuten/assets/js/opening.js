@@ -1,0 +1,5 @@
+/* 演出履歴のフラグ以外、Web Storageは使用しません。 */
+(()=>{'use strict';const el=document.querySelector('#opening');if(!el)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)');let seen=false;try{seen=sessionStorage.getItem('kurashitsugi-opening-seen')==='1'}catch{}if(seen||reduced.matches)return;
+el.hidden=false;document.body.classList.add('opening-running');let done=false;const skip=document.querySelector('#opening-skip');function end(){if(done)return;done=true;el.classList.add('leaving');document.body.classList.remove('opening-running');document.body.classList.add('opening-finished');if(el.contains(document.activeElement))document.querySelector('.brand')?.focus();setTimeout(()=>{el.hidden=true;document.dispatchEvent(new Event('openingend'))},850);try{sessionStorage.setItem('kurashitsugi-opening-seen','1')}catch{}}
+skip.addEventListener('click',end);document.addEventListener('keydown',e=>{if(!done&&e.key==='Escape')end();if(!done&&e.key==='Tab'){e.preventDefault();skip.focus()}});reduced.addEventListener('change',e=>{if(e.matches)end()});setTimeout(end,2250);setTimeout(()=>{el.hidden=true;document.body.classList.remove('opening-running')},4200);
+})();
