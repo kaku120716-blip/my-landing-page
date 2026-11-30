@@ -5,3 +5,46 @@
 @media(max-width:350px){.site-header{padding-inline:10px;gap:7px}.brand strong{font-size:13px}.brand svg{width:30px}.brand small{font-size:7px}.mobile-consult{font-size:11px;padding-inline:7px}.menu-toggle{width:36px;min-width:36px}.hero-copy{padding-top:180px}.hero-copy h1{font-size:1.65rem}.hero-copy .buttons{gap:8px}.hero-copy .button{font-size:12px;gap:10px;padding-inline:12px}.slider-controls{gap:8px}.fixed-cta>a{padding-inline:8px;gap:7px;font-size:13px}.contact-band .button{font-size:13px;padding-inline:12px}.point-content .button{font-size:14px;padding-inline:15px}}
 @media(max-width:900px){html:not(.js) .site-header{height:auto;flex-wrap:wrap;position:relative;background:var(--ivory);color:var(--ink)}html:not(.js) .site-header nav{display:flex;position:static;flex-wrap:wrap;width:100%;padding:10px 0;box-shadow:none}html:not(.js) .menu-toggle{display:none}}
 @media(max-width:600px){.photo-disclaimer{top:100px;bottom:auto;font-size:10px}}
+
+/* 説明文を読みやすくし、320pxでも文末を孤立させない */
+@media (max-width:1150px) {
+  .site-header nav { font-size: 14px; }
+}
+@media (max-width:600px) {
+  .hero-copy > .eyebrow { font-size: 14px; line-height: 1.8; letter-spacing: .025em; }
+  .hero-copy > p:not(.eyebrow), .concerns li, .reform-map > p,
+  .steps p, .faq summary, .faq details p, .page-hero > p:last-child,
+  .contact-band > p, .demo-note p, .footer-main > p { font-size: 1rem; }
+  .news a, .footer-main nav { font-size: 1rem; }
+  .footer-bottom p { font-size: .875rem; }
+  .point-buttons button { font-size: 14px; min-height: 48px; }
+  .menu-toggle { width: 48px; min-width: 48px; height: 48px; }
+  .mobile-consult { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; font-size: 14px; padding: 9px 12px; }
+  .hero-copy h1 { font-size: clamp(1.35rem,6.4vw,2.3rem); }
+  .hero-copy .button { min-height: 52px; }
+  .slide-numbers button { min-height: 44px; }
+  .page-hero .consultation-title { font-size: clamp(1.25rem,6.4vw,2rem); letter-spacing: .015em; }
+  .jump-links { gap: 8px; margin-top: 25px; }
+  .jump-links a { min-height: 52px; gap: 8px; padding: 12px; font-size: 14px; }
+  .jump-long { display: none; }
+  .jump-short { display: inline; }
+  .form-progress { gap: 12px; margin-bottom: 25px; }
+  .form-progress li { gap: 9px; font-size: 15px; }
+  .fixed-cta small { font-size: 11px; }
+  #consultation-form, #confirmation, #completed { scroll-margin-top: 88px; }
+}
+@media (max-width:350px) {
+  .hero-copy { padding-top: 175px; }
+  .hero-copy h1 { font-size: clamp(1.3rem,6.4vw,1.65rem); }
+  .hero-copy .buttons { gap: 8px; }
+  .hero-copy .button { min-width: 0; font-size: 13px; padding: 10px 11px; gap: 9px; }
+  .hero-copy > .eyebrow { font-size: 13px; }
+  .mobile-consult { font-size: 13px; padding-inline: 9px; }
+  .hero-bottom { bottom: 60px; }
+  .jump-links a { padding-inline: 10px; }
+}
+@media (max-width:350px) {
+  .page-hero h1 { font-size: 1.45rem; }
+  .service-copy h2, .service-copy h3 { font-size: 1.4rem; }
+  .case-detail h2 { font-size: 1.5rem; }
+}

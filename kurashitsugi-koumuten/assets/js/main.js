@@ -6,7 +6,7 @@ menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded'
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu?.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus()}});
 nav?.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
 document.addEventListener('click',e=>{if(!header?.contains(e.target))closeMenu()});
-function scroll(){header?.classList.toggle('scrolled',window.scrollY>70);top?.classList.toggle('visible',window.scrollY>500)}scroll();window.addEventListener('scroll',scroll,{passive:true});
+function scroll(){header?.classList.toggle('scrolled',window.scrollY>70);if(top){top.hidden=window.scrollY<=500;top.classList.toggle('visible',window.scrollY>500)}}scroll();window.addEventListener('scroll',scroll,{passive:true});
 document.querySelector('#print-guide')?.addEventListener('click',()=>window.print());
 let opened=[];window.addEventListener('beforeprint',()=>{opened=[...document.querySelectorAll('details')].filter(d=>!d.open);opened.forEach(d=>d.open=true)});window.addEventListener('afterprint',()=>opened.forEach(d=>d.open=false));
 document.addEventListener('visibilitychange',()=>document.body.classList.toggle('tab-inactive',document.hidden));
