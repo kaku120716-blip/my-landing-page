@@ -1,0 +1,164 @@
+[
+  {
+    "file": "assets/images/backgrounds/area.webp",
+    "size": 405174,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "909610dde5c8957d0aab96285a95a4a05479dd0006fa8d7d5f8fa5fa276278eb"
+  },
+  {
+    "file": "assets/images/backgrounds/concerns.webp",
+    "size": 215836,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "a2e65c099223508dbeebe98edcf525ad24413a3063e499a4e4bc819ee1919b1c"
+  },
+  {
+    "file": "assets/images/backgrounds/contact.webp",
+    "size": 199554,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "c90d1af2221ef239b064a15bfa7bc6cf3bd83ce36665bc9124b815bf120430b7"
+  },
+  {
+    "file": "assets/images/concept/interior.webp",
+    "size": 264524,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "ddc8222e3ce4813fc012043fac3874850efbc6d0c1543c47289a437e555385f9"
+  },
+  {
+    "file": "assets/images/craftsman/policy.webp",
+    "size": 193718,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "bcdeb5a15de98d8ea7fbba9c0c82d821a5dc4197b35e172e6c23c2ea5d232659"
+  },
+  {
+    "file": "assets/images/craftsman/tools.webp",
+    "size": 196126,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "0cd49f96b3ac74d23704725ed4b76007c6d58d0342b8de67d0db8382063b4ce9"
+  },
+  {
+    "file": "assets/images/hero/craft.webp",
+    "size": 117316,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "5b12aadfc768517791af0b894557a195af1ad514747331792f6d43c0ada5db66"
+  },
+  {
+    "file": "assets/images/hero/exterior.webp",
+    "size": 286774,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "a64ccd6c50ff365d735e93661e7d66dd4ea85522be8dade64efcfe7d89463010"
+  },
+  {
+    "file": "assets/images/hero/kitchen.webp",
+    "size": 128344,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "c370d3c49052244521ef7bff3578ed3781eb116a5eafb88829bbb98410e465d8"
+  },
+  {
+    "file": "assets/images/hero/living.webp",
+    "size": 219058,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "09064d7b0a483b8fbd2e1cebb633111314b4e8682995774f8bb06630ad0c29c5"
+  },
+  {
+    "file": "assets/images/hero/room.webp",
+    "size": 196158,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "ce8b1efefc4a773cfbc60f237b79049de464027636b59f372e71b2f1782eee70"
+  },
+  {
+    "file": "assets/images/illustration/house.webp",
+    "size": 413488,
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "sha256": "c58e2d53f4738d743c6cc1c4871a578f825cd199f27d74649aadde5b371b324a"
+  },
+  {
+    "file": "assets/images/services/bath.webp",
+    "size": 155956,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "6fb16ccfe530a6dbc604faec486d1d27144c9f9e5e48605ec3ac11e1c2510ccc"
+  },
+  {
+    "file": "assets/images/services/gutter.webp",
+    "size": 265778,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "6b7230ea01829f85afa45febc286e7264bed8fed03fc849f7207c1f1fead0ece"
+  },
+  {
+    "file": "assets/images/services/tatami.webp",
+    "size": 231606,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "195b411292837c4adb9e39afe030526d242d27e155fc10f0dd328c6c23020888"
+  },
+  {
+    "file": "assets/images/works/entrance.webp",
+    "size": 280860,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "d5d225d1b009249b421548a6bb5b944ebb0037f496238e89b3aecd1743b65b37"
+  },
+  {
+    "file": "assets/images/works/kitchen.webp",
+    "size": 168256,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "feb547b7faac0ba5ae43e6ee395127c9dd1f6b2106689daca26466759514f476"
+  },
+  {
+    "file": "assets/images/works/living.webp",
+    "size": 244368,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "sha256": "e710692047be1facd1aa71873b74afeea8975b002b5f7a11b1840305fc747444"
+  }
+]

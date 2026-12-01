@@ -1,0 +1,47 @@
+/* 添付参考：3列の工事案内、2列の大きな施工写真、角丸と軽い操作感。 */
+:root{--photo-radius:22px}
+.field-help{font-size:.875rem;line-height:1.8;color:#58624f;margin:10px 0 0}
+.home-services,.home>.works{background:#fff}
+.home .home-services{padding-top:65px;padding-bottom:40px;background:#fff}
+.home main>.works{padding-top:40px}
+.home .home-services .section-heading,.home main>.works>.section-top>.section-heading{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.home .home-services .section-heading .eyebrow,.home main>.works>.section-top .eyebrow{font-weight:500;font-size:1rem;letter-spacing:.1em;margin-bottom:0}
+.home .home-services .section-heading h2,.home main>.works>.section-top h2{font-size:1.35rem;line-height:1.8;margin-bottom:0}
+.home .home-services .section-top,.home main>.works>.section-top{padding-bottom:22px;border-bottom:1px solid var(--rule);align-items:center}
+.home .home-services .section-top>.button,.home main>.works>.section-top>.button{margin:0;font-size:.875rem;padding:8px 0;min-height:44px;border:0;border-bottom:1px solid #8a9586}
+.service-overview{gap:14px;margin-top:25px}
+.service-overview>a{min-width:0;border-radius:var(--photo-radius);outline-offset:6px}
+.service-overview img{border-radius:var(--photo-radius);aspect-ratio:4/3;transition:filter .45s,transform .55s}
+.service-overview h3{font:600 1rem/1.8 var(--sans);margin:14px 0 5px}
+.service-overview p{font-size:.875rem;color:#626b5b;margin-bottom:0}
+.work-photo{border-radius:var(--photo-radius);isolation:isolate;overflow:hidden}
+.work-photo img{border-radius:inherit;aspect-ratio:4/3;transition:transform .65s ease,filter .65s ease}
+.works-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 22px}
+.work-card-link{display:block;border-radius:var(--photo-radius);outline-offset:7px}
+.work-card-copy{padding-top:2px}
+.work-card-copy h3{font-size:1.35rem;margin-bottom:10px}
+.work-card-copy>p:not(.tag):not(.muted){font-size:.94rem;margin-bottom:10px}
+.work-card-copy>.muted{margin-bottom:12px}
+.card-detail{display:inline-block;font-size:.875rem;color:var(--forest);border-bottom:1px solid #a0ab99;padding-bottom:2px;transition:border-color .3s}
+.work-card-link:focus-visible .card-detail,.work-card-link:hover .card-detail{border-color:var(--forest)}
+.work-card-link:focus-visible h3,.work-card-link:hover h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.home .works-grid>.work-card:nth-child(3){grid-column:1/-1;border-top:1px solid var(--rule);padding-top:32px}
+.home .works-grid>.work-card:nth-child(3) .work-card-link{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.home .works-grid>.work-card:nth-child(3) .work-photo img{aspect-ratio:16/9}
+.home .works-grid>.work-card:nth-child(3) .work-card-copy{padding-right:5vw}
+.concept-photo img,.home-policy>img,.about-intro>img,.area>img,.case-cover>img{border-radius:var(--photo-radius)}
+.home .concept-photo img{border-radius:0 var(--photo-radius) var(--photo-radius) 0}
+.button,.filters button,.point-buttons button{border-radius:5px}
+.button,.filters button,.point-buttons button,.site-header nav>a{transition:background-color .25s,color .25s,border-color .25s,transform .25s}
+.filters button:active,.point-buttons button:active{transform:scale(.98)}
+.point-panel:not([hidden]),.faq details[open]>p{animation:panel-appear .3s ease both}
+@keyframes panel-appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(hover:hover) and (pointer:fine){.work-card-link:hover .work-photo img,.work-card-link:focus-visible .work-photo img{transform:scale(1.035);filter:brightness(1.035)}.service-overview>a:hover img{transform:translateY(-3px);filter:brightness(1.04)}.service-overview>a:hover h3{text-decoration:underline;text-underline-offset:5px}}
+@media(prefers-reduced-motion:no-preference){.service-overview>a:nth-child(2),.works-grid>.work-card:nth-child(2){transition-delay:.08s}.service-overview>a:nth-child(3){transition-delay:.16s}}
+@media(max-width:900px){:root{--photo-radius:18px}.works-grid{gap:32px 20px}.home .home-services .section-heading,.home main>.works>.section-top>.section-heading{gap:12px}.home .home-services .section-heading h2,.home main>.works>.section-top h2{font-size:1.2rem}.home .works-grid>.work-card:nth-child(3) .work-card-link{gap:24px}}
+@media(max-width:600px){:root{--photo-radius:17px}.home .home-services{padding-top:48px;padding-bottom:28px}.home main>.works{padding-top:28px}.home .home-services .section-top,.home main>.works>.section-top{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:16px}.home .home-services .section-heading,.home main>.works>.section-top>.section-heading{gap:12px}.home .home-services .section-heading h2,.home main>.works>.section-top h2{font-size:1.1rem}.home .home-services .section-heading .eyebrow,.home main>.works>.section-top .eyebrow{font-size:.875rem}.home .home-services .section-top>.button,.home main>.works>.section-top>.button{font-size:.8125rem}.service-overview{gap:28px;margin-top:22px}.service-overview img{aspect-ratio:4/3}.service-overview h3{font-size:1.1rem;margin-top:12px}.works-grid{display:grid;grid-template-columns:1fr;gap:32px;margin-top:24px}.works-grid article{margin-bottom:0}.work-card-copy h3{font-size:1.25rem}.work-card-copy .tag{margin-top:16px}.home .works-grid>.work-card:nth-child(3){grid-column:auto;padding-top:0;border:0}.home .works-grid>.work-card:nth-child(3) .work-card-link{display:block}.home .works-grid>.work-card:nth-child(3) .work-photo img{aspect-ratio:4/3}.home .works-grid>.work-card:nth-child(3) .work-card-copy{padding-right:0}.home .concept-photo img{border-radius:var(--photo-radius)}.related-grid{grid-template-columns:1fr}}
+/* 選択アイコンの位置を全ブレークポイントで揃えます。 */
+.menu-toggle[aria-expanded=true]>span:first-child{transform:translate(-50%,-50%) rotate(45deg)}
+.menu-toggle[aria-expanded=true]>span:nth-child(2){transform:translate(-50%,-50%) rotate(-45deg)}
+@media(prefers-reduced-motion:reduce){.point-panel:not([hidden]),.faq details[open]>p{animation:none}.service-overview>a:hover img,.work-card-link:hover .work-photo img,.work-card-link:focus-visible .work-photo img{transform:none}.filters button:active,.point-buttons button:active{transform:none}}
+@media print{.works-grid{display:grid;grid-template-columns:repeat(2,1fr)}.home .works-grid>.work-card:nth-child(3){grid-column:auto;padding:0;border:0}.home .works-grid>.work-card:nth-child(3) .work-card-link{display:block}}
