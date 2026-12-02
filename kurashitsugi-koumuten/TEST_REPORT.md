@@ -81,3 +81,11 @@
 - node scripts/package-preview.mjs：PASS。確認用HTMLも更新。
 - ブラウザー確認ツールがservice_infoタイムアウトのため、この変更後のPC・スマートフォンの実画面確認は未実施。既存の画面検証結果は変更前の結果です。
 - Vercel連携は未接続のため、Vercelへのデプロイと公開URLの確認は未実施。
+
+### Vercel公開後の確認
+
+- production / READY。公開URL：https://kurashitsugi-koumuten.vercel.app/
+- 認証情報を付けずに全49ファイルをHTTP取得し、すべて200・SHA-1一致（HTML16ページと画像・CSS・JavaScript等33ファイル）。リンク先の直接配信を確認。
+- GitHub Pagesも公開処理success、修正CSSをHTTP 200で確認。
+- ブラウザー確認は再試行もタイムアウト。見た目と操作の追加確認は未実施。
+- 公開方法と更新時の注意点はDEPLOYMENT.mdを参照。

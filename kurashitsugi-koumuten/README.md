@@ -82,6 +82,6 @@ GitHubリポジトリ my-landing-page をImportし、Root Directoryを kurashits
 
 ローカル確認：node scripts/build-vercel.mjs。16ページのHTMLとassetsだけをdistへ出力し、制作資料・テンプレート・確認用HTMLは配信しません。HTMLの拡張子と相対リンクを維持するため、下層ページを直接開けます。
 
-Vercelアカウントへの接続と対象GitHubリポジトリへのアクセス許可が必要です。接続前の時点ではVercelへの公開は完了していません。GitHub Pagesの既存URLは維持し、canonicalも既存URLを正本として維持しています。
+Vercelアカウントへの接続と対象GitHubリポジトリへのアクセス許可が必要です。初回は生成済みファイルの直接アップロードで公開しました。公開URLと今後の更新方法は DEPLOYMENT.md に記載しています。GitHub Pagesの既存URLは維持し、canonicalも既存URLを正本として維持しています。
 
 設定の根拠：https://vercel.com/docs/builds/configure-a-build
