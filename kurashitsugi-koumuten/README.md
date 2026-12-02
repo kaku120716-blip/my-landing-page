@@ -75,3 +75,13 @@ git push origin main
 追加資料にある旧5ページ構成へ戻さず、会社概要・FAQ・お知らせ・事例詳細の独立URLを維持しています。トップの説明を膨らませすぎないよう、住宅図・詳しい流れ・FAQは下層へ案内します。パララックスや文字の細かい分割アニメーションは追加していません。
 
 相談フォームには任意の希望日・希望時間を追加しました。入力だけで予約は成立しないことを明記し、確認・戻る・完了と消去までデモで動作します。固定CTAはフォームでは生成せず、メニュー表示中とページ末尾でも隠れます。
+
+## Vercelへの公開
+
+GitHubリポジトリ my-landing-page をImportし、Root Directoryを kurashitsugi-koumuten に設定してください。FrameworkはOtherです。vercel.json にビルドコマンドと出力先distを設定済みです。追加のnpmパッケージは不要です。
+
+ローカル確認：node scripts/build-vercel.mjs。16ページのHTMLとassetsだけをdistへ出力し、制作資料・テンプレート・確認用HTMLは配信しません。HTMLの拡張子と相対リンクを維持するため、下層ページを直接開けます。
+
+Vercelアカウントへの接続と対象GitHubリポジトリへのアクセス許可が必要です。接続前の時点ではVercelへの公開は完了していません。GitHub Pagesの既存URLは維持し、canonicalも既存URLを正本として維持しています。
+
+設定の根拠：https://vercel.com/docs/builds/configure-a-build

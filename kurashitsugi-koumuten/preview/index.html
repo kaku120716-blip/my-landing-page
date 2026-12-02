@@ -330,6 +330,19 @@ main a,main button,main input,main textarea,main select,summary{scroll-margin-bo
 @media(max-width:370px){.site-header{padding-inline:14px;gap:7px}.site-header .brand strong{font-size:14px}.site-header .brand small{font-size:8px}.site-header .brand svg{width:26px}.site-header .brand{gap:4px}.mobile-consult{padding-inline:8px;font-size:.75rem}.menu-toggle{min-width:42px;width:42px}.hero-copy .button{font-size:.8125rem;padding-inline:12px}.fixed-cta>a{padding-inline:9px;font-size:.875rem;gap:7px}.fixed-cta small{font-size:.6875rem}}
 @media print{.fixed-cta,.mobile-consult,.page-top{display:none!important}.has-fixed-cta .site-footer{padding-bottom:0}.home-concerns{background:none}.decision-links{background:none}}
 
+/* Keep the hero caption and controls below the actions at every viewport height. */
+@media screen{
+.hero{display:flex;flex-direction:column;height:auto;min-height:clamp(710px,88svh,940px);max-height:none}
+.hero-copy{flex:1 0 auto;padding-top:clamp(160px,23svh,225px);padding-bottom:40px}
+.hero-bottom{position:relative;inset:auto;flex-shrink:0;margin:0 5vw 40px 8vw}
+}
+@media screen and (max-width:1150px){.hero-bottom{margin-left:6vw}}
+@media screen and (max-width:600px){
+.hero{min-height:clamp(680px,92svh,850px)}
+.hero-copy{padding-top:185px;padding-bottom:32px}
+.hero-bottom{margin:0 22px 40px}
+}
+
 </style>
 
 

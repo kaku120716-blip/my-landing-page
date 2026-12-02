@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+for(const script of ['build.mjs','check.mjs']) execFileSync(process.execPath,[path.join(root,'scripts',script)],{cwd:root,stdio:'inherit'});
+const output=path.join(root,'dist');
+if(path.dirname(output)!==root || path.basename(output)!=='dist') throw new Error('Invalid output directory');
+fs.rmSync(output,{recursive:true,force:true});
+fs.mkdirSync(output);
+const pages=fs.readdirSync(root).filter(name=>name.endsWith('.html'));
+for(const name of pages) fs.copyFileSync(path.join(root,name),path.join(output,name));
+fs.cpSync(path.join(root,'assets'),path.join(output,'assets'),{recursive:true});
+console.log('Vercel output: '+pages.length+' HTML pages and assets in dist/');
